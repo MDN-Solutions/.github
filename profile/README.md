@@ -1,7 +1,7 @@
 # MDN Solutions
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MDN-Solutions/.github/main/profile/banner.jpg" alt="MDN Solutions — Digital solutions for businesses" width="100%">
+  <img src="https://raw.githubusercontent.com/MDN-Solutions/.github/main/profile/banner.jpg" alt="MDN Solutions" width="100%">
 </p>
 
 <p align="center">
@@ -11,14 +11,21 @@
 </p>
 
 <p align="center">
-  <a href="https://www.mdnsolutions.com.br/">Website</a>
+  <a href="https://www.mdnsolutions.com.br/"><strong>OFFICIAL WEBSITE</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://www.mdnsolutions.com.br/catalogo/">Explore our services</a>
+  <a href="https://www.mdnsolutions.com.br/catalogo/"><strong>SERVICES CATALOG</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.instagram.com/mdnsolutions/">Instagram</a>
   &nbsp;·&nbsp;
   <a href="https://wa.me/5581998576040">Start a project</a>
 </p>
+
+## Explore MDN Solutions
+
+Discover our work and the solutions we offer:
+
+- **Official website:** [www.mdnsolutions.com.br](https://www.mdnsolutions.com.br/)
+- **Services catalog:** [Explore the MDN Solutions catalog](https://www.mdnsolutions.com.br/catalogo/)
 
 ---
 
